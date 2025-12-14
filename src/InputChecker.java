@@ -8,7 +8,7 @@ public class InputChecker {
             return -1;
         }
         int value = sc.nextInt();
-        sc.nextLine(); // съесть Enter
+        sc.nextLine(); // нажатие Enter
         return value;
     }
 }
