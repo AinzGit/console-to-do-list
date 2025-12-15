@@ -17,7 +17,7 @@ public class ToDoMain {
                     System.out.println("Выход из программы.");
                     return;
                 }
-                default -> System.out.println("Неизвестная команда!");
+                default -> System.out.println("Неизвестная команда");
             }
         }
     }

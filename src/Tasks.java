@@ -28,7 +28,7 @@ public class Tasks {
     //-------------- Просмотр задач --------------------
     public static void showTasks() {
         if (taskCount == 0) {
-            System.out.println("Список задач пуст!");
+            System.out.println("Список задач пуст");
             return;
         }
 
@@ -43,7 +43,7 @@ public class Tasks {
     public static void deleteTask(Scanner userInput) {
 
         if (taskCount == 0) {
-            System.out.println("Нечего удалять!");
+            System.out.println("Нет задач для удаления");
             return;
         }
 
