@@ -3,8 +3,8 @@ import java.util.Scanner;
 public class Tasks {
     private static final int MAX = 100;
 
-    private static String[] tasks = new String[MAX];
-    private static boolean[] done = new boolean[MAX];
+    private static final String[] tasks = new String[MAX];
+    private static final boolean[] done = new boolean[MAX];
     private static int taskCount = 0;
 
     //----------------Добавление задач---------------------
@@ -47,9 +47,9 @@ public class Tasks {
             return;
         }
 
-        // ---------- Проверка: если номер задачи воспадает с тем что в массиве - удаляет ---------------
+        // ---------- Проверка: если номер задачи совпадает с тем что в массиве - удаляет ---------------
         System.out.print("Введите номер задачи для удаления: ");
-        int number = userInput.nextInt();
+        int number = InputChecker.checkInput(userInput);
         userInput.nextLine(); // добавляет Enter
 
         int index = number - 1;
@@ -78,7 +78,7 @@ public class Tasks {
         }
 
         System.out.print("Какой номер у задачи, которую вы выполнили?: ");
-        int number = InputChecker.readInt(userInput);
+        int number = InputChecker.checkInput(userInput);
         if (number == -1) return;
 
         int index = number - 1;
@@ -95,5 +95,6 @@ public class Tasks {
 
         done[index] = true;
         System.out.println("Успех - задача обновлена!");
+
     }
 }

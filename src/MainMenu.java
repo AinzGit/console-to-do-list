@@ -1,5 +1,5 @@
 public class MainMenu {
-    static void printCommands(){
+    static void Menu(){
         System.out.println("""
                 
                 |======= Меню =======|

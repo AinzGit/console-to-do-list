@@ -1,7 +1,7 @@
 import java.util.Scanner;
 
 public class InputChecker {
-    public static int readInt(Scanner sc) {
+    public static int checkInput(Scanner sc) {
         if (!sc.hasNextInt()) {
             System.out.println("Ошибка: нужно ввести число!");
             sc.nextLine(); // выбросить мусор
