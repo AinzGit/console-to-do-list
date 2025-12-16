@@ -3,7 +3,9 @@ import java.util.Scanner;
 public class ToDoMain {
 
     private static final int CMD_ADD = 1;
-    private static final int CMD_SHOW = 2;
+    private static final int CMD_SHOW = 2;  //заменил магические цифры на названия поскольку так будет легче контролировать логику,
+    private static final int  CMD_SHOW = 2; // читаемость, так код выглядит более
+    private static final int CMD_DELETE = 3; // оптимизированным, им проще управлять
     private static final int CMD_DELETE = 3;
     private static final int CMD_MARK = 4;
     private static final int CMD_EXIT = 0;
