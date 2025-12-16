@@ -40,7 +40,7 @@ public class Tasks {
     }
 
     //-------------------- Удаление задач -----------------------
-    public static void deleteTask(Scanner userInput) {
+    public static void  deleteTask(Scanner userInput) {
 
         if (taskCount == 0) {
             System.out.println("Нечего удалять!");
